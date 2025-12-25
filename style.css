@@ -1,0 +1,262 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.ct-wrapper {
+    padding: 0vw 8vw;
+}
+
+nav {
+    position: sticky;
+    /* position:fixed; */
+    top: 0px;
+    width: 100%;
+    z-index: 1;
+}
+
+.nav-links {
+    width: 100%;
+    background-color: white;
+    display: flex;
+    /* position: fixed; */
+
+}
+
+.center {
+    display: flex;
+    align-items: center;
+    gap: 38vw;
+    font-size: 20px;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: 30px;
+    background-color: white;
+
+}
+
+.action-buttons a {
+    text-decoration: none;
+    cursor: pointer;
+    color: black;
+    font-weight: 500;
+    position: relative;
+    transition: 0.3s ease;
+
+    &:hover {
+        font-weight: 600;
+        color: green;
+        text-decoration: underline !important;
+
+    }
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background: white;
+    padding: 10px 0px;
+    min-width: 150px;
+    top: 100%;
+    left: 0;
+
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 8px 12px;
+    font-weight: 400;
+    text-decoration: none;
+    color: black;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background: white;
+    text-decoration: underline;
+}
+
+.container img {
+    object-fit: cover;
+}
+
+.deals {
+    display: flex;
+    flex-direction: row;
+    gap: 23px;
+}
+
+.deal {
+    width: 200px;
+    /* height: 140px; */
+    /* background-color: palegreen; */
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    border-radius: 10px;
+    flex-direction: column;
+}
+.deal img {
+    width: 100%;
+    aspect-ratio: 3/2;
+    object-fit: cover;
+}
+.deal div {
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+.featured {
+    display: flex;
+    flex-direction: row;
+    gap: 23px;
+}
+.feature img,
+.img-wrapper img {
+    width: 100%;
+    aspect-ratio: 3/2;
+    object-fit: cover;
+    transition-duration: .8s;
+    &:hover {
+        scale: 1.1;
+    }
+}
+.feature div {
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+.img-wrapper {
+    width: 100%;
+    aspect-ratio: 3/2;
+    overflow: hidden !important;
+}
+.text {
+    color: black;
+    &:hover {
+        color: green;
+        font-weight: 500;
+    }
+}
+small {
+    color: black;
+
+}
+.apple {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+
+}
+.ball {
+    width: 200px;
+    text-align: center;
+    color: white;
+}
+.img-wrapper img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+.text1 {
+    color: green;
+    font-weight: 500;
+}
+.text2 {
+    font-weight: 500;
+    color: black;
+}
+.feature {
+    color: white;
+}
+.mattress {
+    display: flex;
+    gap: 30px;
+    color: white;
+}
+.mat-brands img {
+    width: 100%;
+    aspect-ratio: 3/2;
+    object-fit: cover;
+    transition-duration: .8s;
+    &:hover {
+        scale: 1.1;
+    }
+}
+.mat-brands div {
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+.mat-brands {
+    width: 200px;
+    color: white;
+
+}
+.foot {
+    background-color: black;
+    width: 100%;
+    height: 150px;
+    font-weight: 200 !important;
+}
+
+.enter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.ctn-footer {
+    padding: 0vw 8vw;
+}
+
+/* top-image  */
+.slider-wrap {
+    width: 100%;
+    position: relative;
+  
+}
+
+
+.slider-element img {
+    width: 100%;
+    height: 400px;
+    border-radius: 5px;
+    object-fit: cover;
+   
+}
+
+.ctrl-btn {
+    outline: none;
+    border: none;
+    background-color: rgba(0, 0, 0, 0.605);
+    width: 50px;
+    color: white;
+    height: 50px;
+    border-radius: 100%;
+    font-weight: 600;
+    position: absolute;
+    top: calc(50% - 25px);
+}
+
+.prev-arrow {
+    left: 0px;
+}
+
+.next-arrow {
+    right: 0px;
+}

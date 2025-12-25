@@ -1,0 +1,125 @@
+<!-- 
+SLICK JS CSS
+JQUERY CDN
+SLICK JS JS-FILE 
+
+
+
+div (relative)
+-----div (Holds Slidable Elements)
+-----------div (Slider One)
+-----------div (Slider Two)
+-----------div
+-----------div
+-----------div
+-----------div
+-----button (absolute)
+-----button (absolute)
+
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+
+    <style>
+        .slider-wrap {
+            width: 50%;
+            position: relative;
+            /* height: 100px; */
+            /* background-color: red; */
+        }
+
+        .slider-element {
+            padding: 5px;
+        }
+
+        .slider-element img {
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        .ctrl-btn {
+            outline:none;
+            border: none;
+            background-color: black;
+            width: 50px;
+            color: white;
+            height: 50px;
+            border-radius: 100%;
+            font-weight: 600;
+            position: absolute;
+            top: calc(50% - 25px);
+        }
+        .prev-arrow{
+            left: 0px;
+        }
+        .next-arrow {
+            right: 0px;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <div class="slider-wrap">
+        <div class="slider-elements-wrapper">
+            <div class="slider-element">
+                <img src="https://www.furniturehub.com.np/_next/image?url=https%3A%2F%2Fbackend.furniturehub.com.np%2Fuploads%2Fbanner%2Fimages%2FFurniture_Hub_setup.jpg&w=1920&q=75"
+                    alt="">
+            </div>
+            <div class="slider-element">
+                <img src="https://www.furniturehub.com.np/_next/image?url=https%3A%2F%2Fbackend.furniturehub.com.np%2Fuploads%2Fbanner%2Fimages%2FFurniture_Hub_setup.jpg&w=1920&q=75"
+                    alt="">
+            </div>
+            <div class="slider-element">
+                <img src="https://www.furniturehub.com.np/_next/image?url=https%3A%2F%2Fbackend.furniturehub.com.np%2Fuploads%2Fbanner%2Fimages%2FFurniture_Hub_setup.jpg&w=1920&q=75"
+                    alt="">
+            </div>
+            <div class="slider-element">
+                <img src="https://www.furniturehub.com.np/_next/image?url=https%3A%2F%2Fbackend.furniturehub.com.np%2Fuploads%2Fbanner%2Fimages%2FFurniture_Hub_setup.jpg&w=1920&q=75"
+                    alt="">
+            </div>
+            <div class="slider-element">
+                <img src="https://www.furniturehub.com.np/_next/image?url=https%3A%2F%2Fbackend.furniturehub.com.np%2Fuploads%2Fbanner%2Fimages%2FFurniture_Hub_setup.jpg&w=1920&q=75"
+                    alt="">
+            </div>
+        </div>
+        <button class="ctrl-btn prev-arrow">left</button>
+        <button class="ctrl-btn next-arrow">right</button>
+    </div>
+
+
+
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script type="text/javascript" src="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+
+
+    <script>
+        $('.slider-elements-wrapper').slick(
+            {
+                infinite: true,
+                slidesToShow: 1,
+                slidesToScroll: 1,
+                autoplay: true,
+                autoplaySpeed: 2000,
+                prevArrow : $('.prev-arrow'),
+                nextArrow : $('.next-arrow'),
+                // dots:tru5
+            }
+        );
+    </script>
+</body>
+
+</html>
